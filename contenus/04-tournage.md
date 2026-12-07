@@ -4,6 +4,8 @@
 
 ## Le lieu
 
+**Décidé (07/12)** : des lieux à Roubaix ou ailleurs dans la métropole. Lesquels exactement reste à choisir. À l'écran, on ne montre ni nom ni logo du lieu (règle du 12/11).
+
 | Option | Pour | Contre | Coût |
 |---|---|---|---|
 | **Le terrain des dimanches, en marge d'une journée** (avant ou après les matchs) | Gratuit ou presque, les joueurs sont déjà là | Peu de temps, bruit, lumière variable, joueurs fatigués | À voir avec le complexe |
@@ -29,7 +31,7 @@
 | Les fiches de jeu imprimées | 1 par jeu | Règle, questions, ordre |
 | Autorisations vierges et stylos | 1 par joueur | |
 
-Une partie peut venir de **Poleed** (D6), si son rôle est fixé.
+Poleed est mise de côté (07/12) : le matériel est à trouver ou à acheter.
 
 ## L'équipe
 
@@ -58,7 +60,7 @@ Une partie peut venir de **Poleed** (D6), si son rôle est fixé.
 
 ## Les règles du jour
 
-- Une autorisation signée par joueur, **avant** la première prise.
+- Une autorisation version 2 (ou l'avenant) signée par joueur, **avant** la première prise (`07-autorisation.md`).
 - Aucun mineur.
 - Pas d'alcool, pas de marque concurrente d'un sponsor bien en vue (à vérifier avec l'offre partenaires).
 - Les chiffres SFL utilisés dans les questions sont vérifiés dans l'app la veille.

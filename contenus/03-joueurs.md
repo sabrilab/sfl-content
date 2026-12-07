@@ -1,10 +1,10 @@
 # 03. Les joueurs et les équipes envisagés
 
-**Rien n'est décidé ici.** Ce sont les noms qui reviennent dans le travail déjà fait. Personne n'a été contacté.
+**Ilyes et Sabri choisissent les joueurs (07/12).** Ce sont seulement les noms qui reviennent dans le travail déjà fait. Personne n'a été contacté.
 
 ## La règle pour choisir
 
-1. **Il a signé l'autorisation** (E3, la charte), et l'autorisation couvre bien le tournage hors match (voir `06-decisions.md`, point 3). Sans ça, il ne passe pas à l'écran.
+1. **Il a signé l'autorisation version 2**, ou l'avenant « tournage hors match » s'il avait déjà signé la version 1 (`07-autorisation.md`). Sans ça, il ne passe pas à l'écran.
 2. **Il est majeur.**
 3. **Il a envie.** Un mini-jeu marche avec quelqu'un qui parle, qui chambre, qui assume.
 4. **Il y a de la variété** : pas seulement le top 10, des joueurs des trois divisions, des anciens et des nouveaux. Un visage du top 10 pour trois autres (`reseaux/03` §8).

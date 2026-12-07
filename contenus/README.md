@@ -14,6 +14,7 @@
 | [`04-tournage.md`](04-tournage.md) | Les contraintes d'une journée de tournage : lieu, matériel, équipe, autorisations, déroulé type |
 | [`05-planning.md`](05-planning.md) | Le planning éditorial proposé, de décembre 2026 à mars 2027 |
 | [`06-decisions.md`](06-decisions.md) | Ce que Bola doit trancher, avec une recommandation pour chaque point |
+| [`07-autorisation.md`](07-autorisation.md) | L'autorisation E3 version 2, avec le tournage hors match, et un avenant pour ceux qui ont déjà signé |
 
 ---
 
@@ -40,12 +41,20 @@ Tout le travail réseaux est sur la branche **`claude/nifty-clarke-882393`** de 
 - **Les séries « Vestiaire », « POV », « Face-à-Face »** : du brut et des duels, prévus mais pas tournés.
 - **La veille Pitch Addict, Kings League, Baller League** est dans `reseaux/02-etude.md` §6.
 
+### Réponses du 07/12 (Ilyes et Sabri)
+
+- **TikTok** : le compte sera créé bientôt.
+- **Poleed** : pas de rôle pour l'instant, mis de côté. Le tournage se fait sans elle.
+- **Les lieux** : à Roubaix ou ailleurs dans la métropole.
+- **L'autorisation** : on ajoute le tournage hors match (fait, `07-autorisation.md`).
+- **Les joueurs** : vous les choisissez.
+- **Les « expériences footballistiques »** : c'est votre parcours. Ilyes connaît les clubs de la région (AS Templeuve, formé à l'US Lesquin, puis l'AS JBR à Roubaix, Flers à Villeneuve-d'Ascq, Wasquehal, Lambersart). Sabri a organisé, coordonné et fait le marketing de la Push Cup, un tournoi international de jeunes à Roubaix, et était au club de Lomelay. Ce que ça donne en formats : `01-formats.md` §C.
+
 ### Encore ouvert
 
-- **Les « expériences footballistiques »** : je n'en trouve **aucune trace écrite** dans les dépôts ni dans les sessions que je peux lire. Si on en a parlé dans une conversation claude.ai, il me faut tes idées de l'époque : je les ajoute à `01-formats.md`. En attendant, j'en propose une liste.
-- **Le TikTok** n'existe pas, alors que c'est la plateforme des mini-jeux.
+- **Le TikTok** sera créé bientôt (07/12).
 - **Le direct** n'a pas démarré : au 25/11, les journées n'étaient pas encore filmées.
-- **Le rôle de Poleed** n'est pas fixé ; on ne sait pas qui filme et qui monte.
-- **Combien de joueurs ont signé l'autorisation E3** : pas de chiffre connu. Et l'E3 couvre le direct et les extraits de match ; **un tournage en salle hors match n'y est pas clairement prévu** (voir `06-decisions.md`).
+- **Qui filme et qui monte** : Poleed est mise de côté (07/12), il faut trouver les personnes.
+- **Combien de joueurs ont signé l'autorisation E3** : pas de chiffre connu. La version 2 avec le tournage hors match est prête (`07-autorisation.md`), à faire relire.
 - **Le nom exact et le numéro de l'association**, nécessaires pour les autorisations et une éventuelle location.
 - **Le hangar** (17/11) : construire un mini-stade dans la métropole a été estimé à 400 k€ – 2 M€, plus 50 à 150 k€ de terrain. Conclusion de l'époque : louer une salle couverte est le test le moins cher. Ça rejoint le besoin d'une salle pour tourner.
