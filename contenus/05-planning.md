@@ -7,9 +7,9 @@
 | N° | Vidéo | Dossier | État au 07/12 |
 |---|---|---|---|
 | 01 | Le repli défensif | `tactique-five/` | ✅ Validée |
-| 02 | Défendre en 1 contre 1 | `tactique-five/` | 🟡 À valider |
-| 03 | Presser sans le ballon | `tactique-five/` | 🟡 À valider |
-| 06 | Seul face au gardien | `tactique-five/` | 🟡 À valider |
+| 02 | Défendre en 1 contre 1 | `tactique-five/` | ✅ Validée le 07/12 |
+| 03 | Presser sans le ballon | `tactique-five/` | ✅ Validée le 07/12 |
+| 06 | Seul face au gardien | `tactique-five/` | ✅ Validée le 07/12 |
 | 07 | Échauffement et étirements | `tactique-five/` | 🟡 À valider |
 | 04 | Le placement du gardien | `regles-sfl-videos/` | 🟡 À valider |
 | 05 | Les corners | `regles-sfl-videos/` | 🟡 À valider |
@@ -87,13 +87,12 @@ Chaque jour à 18 h 30, sur les quatre plateformes. La colonne « À préparer �
 
 Avec 20 mini-jeux, le créneau de 12 h 30 est tenu jusqu'à fin janvier. Le tournage n° 2 (samedi 20 février) prend le relais.
 
-## Ce qui dépend de toi cette semaine
+## Où on en est (07/12, 19 h 30)
 
-1. **Valider 02, 03 et 06** d'ici jeudi 10/12.
-2. **Dire oui aux découpes A et B**, et aux nouvelles vidéos N1 à N5 (je propose les sujets ci-dessus, à toi de choisir).
-3. **Créer TikTok et Snapchat** (`sundayfiveleague`, profil public pour Spotlight) avant le 15/12. D'ici là, on publie sur Instagram et YouTube, et on rattrape les premières vidéos sur TikTok et Snapchat dès que les comptes existent.
-4. **Répondre aux questions des vidéos 08 et 09** avant le 26/12.
-5. **Qui publie chaque soir** : 4 plateformes et 2 stories par jour, c'est environ 20 minutes par soir. Un outil de programmation (Metricool, par exemple, prévu dans le travail réseaux) évite d'y penser chaque jour.
+- ✅ Bola a validé les vidéos 02, 03 et 06, les découpes A et B et les 5 nouveaux sujets. Elles sont produites dans le fil des vidéos tactiques.
+- 🟡 Bola crée TikTok et Snapchat (`sundayfiveleague`, profil public pour Spotlight) : à faire avant le 15/12.
+- 🟡 Bola publie lui-même chaque soir en attendant Metricool, qui sera installé bientôt.
+- ⚪ Restent à faire : valider 07, 04 et 05 d'ici le 17/12, et répondre aux questions de 08 et 09 avant le 26/12.
 
 ## La légende type d'une vidéo tactique
 
