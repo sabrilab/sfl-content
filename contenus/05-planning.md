@@ -1,54 +1,72 @@
-# 05. Le planning éditorial proposé
+# 05. Le planning de diffusion et de préparation
 
-**Proposition à valider.** Les dates de journées SFL sont à recaler sur l'app (une journée reportée décale tout). La saison finit vers la J18, le 7 février 2027, puis la cérémonie des trophées (date à fixer).
+*Version 2, 07/12/2026. On commence par les Shorts tactiques (décision de Bola, 07/12). Les mini-jeux arrivent après le tournage de janvier. Rien n'est publié tant que tu n'as pas validé.*
 
-## Les grandes étapes
+**Les vidéos tactiques** sont rangées dans `/mnt/project-files/contenus-reseaux/` (voir son `LISEZMOI.md`). Format vertical, 60 s, sans voix : la musique s'ajoute dans Instagram ou TikTok au moment de publier, et la voix off IA viendra plus tard.
 
-| Quand | Quoi |
-|---|---|
-| **Décembre 2026** | Préparer : trancher les décisions (`06`), ouvrir le TikTok, mettre l'autorisation à jour, faire un **test de 30 min en marge d'un dimanche** (6, 13 ou 20/12), réserver le lieu |
-| **Samedi 9 janvier 2027** | **Journée de tournage n° 1** : 15 à 25 mini-jeux et l'expérience n° 1 (alternative : samedi 16/01) |
-| **Dès le lundi 11 janvier** | Publication des mini-jeux : 2 à 3 par semaine |
-| **Vendredi 29 janvier** | Sortie de l'expérience n° 1 sur YouTube |
-| **Dimanche 7 février (environ)** | J18, dernière journée : contenus « la course finale » |
-| **Samedi 20 février** (proposition) | **Journée de tournage n° 2**, avec des équipes de 10 : expérience n° 2, nouveaux mini-jeux, avant la cérémonie |
-| **Fin février ou mars** | La cérémonie : contenus de remise des trophées ; sortie de l'expérience n° 2 |
-
-## La semaine type à partir de janvier
-
-Les formats hebdo gardent leurs jours. Les mini-jeux prennent les jours libres.
-
-| Jour | Instagram | TikTok | YouTube |
+| N° | Vidéo | Dossier | État au 07/12 |
 |---|---|---|---|
-| Lundi | Carrousel (Les Cartes, si dimanche filmé) | « La Course en 30 s » | Le Résumé 18 h (si dimanche filmé) |
-| Mardi | Reel Le Top 5 (si dimanche filmé) | Le Top 5 | Short |
-| **Mercredi** | **Reel mini-jeu** | **Mini-jeu** | **Short mini-jeu** |
-| Jeudi | Carrousel La Course | — | — |
-| Vendredi | Story La Feuille 19 h | — | **Vidéo longue** (une semaine sur deux, quand il y en a) |
-| **Samedi** | **Reel mini-jeu** | **Mini-jeu** | **Short mini-jeu** |
-| Dimanche | Stories du terrain, Le But du Dimanche | Le But du Dimanche | Live + Short |
+| 01 | Le repli défensif | `tactique-five/` | ✅ Validée |
+| 02 | Défendre en 1 contre 1 | `tactique-five/` | 🟡 À valider |
+| 03 | Presser sans le ballon | `tactique-five/` | 🟡 À valider |
+| 06 | Seul face au gardien | `tactique-five/` | 🟡 À valider |
+| 07 | Échauffement et étirements | `tactique-five/` | 🟡 À valider |
+| 04 | Le placement du gardien | `regles-sfl-videos/` | 🟡 À valider |
+| 05 | Les corners | `regles-sfl-videos/` | 🟡 À valider |
+| 08 | Les règles SFL | `regles-sfl-videos/` | ⚪ Le script attend tes réponses |
+| 09 | Les points Pépite d'Or | `regles-sfl-videos/` | ⚪ Le script attend tes réponses |
 
-Si les dimanches ne sont toujours pas filmés : **un troisième mini-jeu le lundi** à la place du Résumé.
+## Le rythme
 
-## Le calendrier, semaine par semaine
+- **Deux rendez-vous par semaine : le mercredi et le samedi, à 18 h 30** (heure à recaler avec les statistiques après trois semaines).
+- **Où** : Reels Instagram, Shorts YouTube et TikTok dès que le compte existe. Un seul fichier, publié en natif sur chaque plateforme.
+- **Décembre et début janvier** : les deux rendez-vous sont des vidéos tactiques.
+- **À partir du 13 janvier** : le mercredi passe aux mini-jeux tournés le 9 janvier, et le samedi reste tactique tant qu'il y a des vidéos (les suivantes, ou les versions avec voix off).
+- **Les formats du dimanche** (La Feuille, Le But du Dimanche, Le Résumé, Le Top 5, La Course) s'ajoutent dès que les dimanches sont filmés.
 
-| Semaine | Mini-jeux (mer. et sam.) | Long | Temps fort |
-|---|---|---|---|
-| 7 → 13 déc. | — | — | Test de 30 min en marge du dimanche ; on publie 1 ou 2 tests en Trial Reel |
-| 14 → 20 déc. | — | — | Lieu réservé, casting fixé, autorisation à jour |
-| 21 déc. → 3 janv. | — | — | Fêtes : rythme léger. Fiches de jeu écrites, questions vérifiées |
-| 4 → 10 janv. | Teaser « samedi on tourne » | — | **Tournage n° 1, samedi 9/01** |
-| 11 → 17 janv. | « Sors du cadre si… » ; « Plus grande légende » | — | |
-| 18 → 24 janv. | « Rangez-vous par note BOLA » ; « Toi ou lui » | Teaser de l'expérience n° 1 (Short) | |
-| 25 → 31 janv. | « Le dernier debout » ; « La barre » | **Expérience n° 1, vendredi 29/01** | |
-| 1 → 7 févr. | « Qui a dit ça ? » ; « Le tir au but à l'aveugle » | 2 Shorts tirés de l'expérience | **J18, la course finale** |
-| 8 → 14 févr. | « Je vends / j'achète » ; « Top 5 en 30 s » | — | Annonce du vainqueur de la Pépite d'Or (si J18 jouée) |
-| 15 → 21 févr. | « Le onze sans hésiter » ; « Jongles en chaîne » | — | **Tournage n° 2, samedi 20/02** |
-| 22 → 28 févr. | « Défendre l'indéfendable » ; « Devine le joueur » | 2 Shorts | Cérémonie (date à fixer) |
-| Mars | Les mini-jeux du tournage n° 2 | **Expérience n° 2** | |
+## Le calendrier
 
-L'ordre des mini-jeux est indicatif : on publie d'abord ceux qui sont les plus réussis au montage, et on garde un bon en réserve pour les semaines creuses.
+La colonne « À préparer » dit ce qui doit être prêt **avant** la date de publication.
+
+| Date | Publication | À préparer avant |
+|---|---|---|
+| **Mer. 9 déc.** | **01 · Le repli défensif** | Couverture du Reel (la miniature existe), légende, musique choisie dans l'app |
+| Sam. 12 déc. | 02 · Défendre en 1 contre 1 | **Valider 02, 03 et 06** d'ici jeudi 10/12 |
+| Mer. 16 déc. | 03 · Presser sans le ballon | Créer le TikTok (pour y publier aussi 01 et 02) |
+| Sam. 19 déc. | 06 · Seul face au gardien | Valider 07, 04 et 05 |
+| Mer. 23 déc. | 07 · Échauffement et étirements | |
+| Sam. 26 déc. | *Pause de Noël* (ou une story « les 5 vidéos de l'année ») | |
+| Mer. 30 déc. | 04 · Le placement du gardien | Répondre aux 4 questions des scripts 08 et 09 |
+| Sam. 2 janv. | 05 · Les corners | Générer 08 et 09, puis les valider |
+| Mer. 6 janv. | 08 · Les règles SFL | Fiches des mini-jeux, liste des joueurs, autorisations imprimées |
+| **Sam. 9 janv.** | 09 · Les points Pépite d'Or, et une story « on tourne aujourd'hui » | **Journée de tournage n° 1** (mini-jeux et expérience n° 1) |
+| Mer. 13 janv. | Mini-jeu n° 1 | Monter les 4 premiers mini-jeux entre le 10 et le 12/01 |
+| Sam. 16 janv. | Tactique : 01 avec la voix off (ou une nouvelle vidéo) | La voix off IA de 01 à 04 |
+| Mer. 20 janv. | Mini-jeu n° 2 | |
+| Sam. 23 janv. | Tactique : 02 avec la voix off | |
+| Mer. 27 janv. | Mini-jeu n° 3 | Monter l'expérience n° 1 |
+| **Ven. 29 janv.** | **Expérience n° 1 sur YouTube** (vidéo longue) | Miniature, titre, chapitres |
+| Sam. 30 janv. | Short tiré de l'expérience n° 1 | |
+| Mer. 3 févr. | Mini-jeu n° 4 | |
+| Sam. 6 févr. | « La course finale » (veille de la J18) | Le classement vérifié dans l'app |
+| Dim. 7 févr. | J18, la dernière journée | |
+| Février | Mini-jeux le mercredi, tactique ou Shorts de l'expérience le samedi ; **tournage n° 2 le samedi 20 février** ; cérémonie des trophées (date à fixer) | |
+
+## Ce qui dépend de toi cette semaine
+
+1. **Valider 02, 03 et 06** avant jeudi 10/12, pour tenir le 12 et le 16.
+2. **Créer le TikTok** avant le 16/12.
+3. **Répondre aux questions des vidéos 08 et 09** avant fin décembre.
+
+## La légende type d'une vidéo tactique
+
+> [Le titre de la vidéo, par exemple : Le repli défensif en five.]
+> [Une phrase : l'erreur qu'on voit chaque dimanche, et ce qu'il faut faire à la place.]
+> Tu joues le dimanche dans la métropole lilloise ? La SFL, c'est le foot à 5 avec ta note et ton classement. getbola.app/sfl
+> #foot5 #five #futsal #tactique #SFL
+
+Au plus cinq hashtags, aucun nom de lieu (règle du 12/11).
 
 ## La mesure
 
-Après trois semaines (vers le 1er février) : quels mini-jeux sont le plus regardés jusqu'au bout et le plus partagés. On en refait plus au tournage n° 2, on abandonne ceux qui ne prennent pas. Le vrai indicateur reste **les inscriptions à la ligue** (« Comment as-tu connu la SFL ? »), pas les vues.
+Vers le 10 janvier, après huit vidéos tactiques : lesquelles sont regardées jusqu'au bout et lesquelles sont enregistrées (c'est le signal clé d'une vidéo qui apprend quelque chose). On refait plus de vidéos sur les sujets qui marchent. Le vrai indicateur reste **les inscriptions à la ligue** (« Comment as-tu connu la SFL ? »), pas les vues.

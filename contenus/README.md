@@ -12,7 +12,7 @@
 | [`02-ligne-editoriale.md`](02-ligne-editoriale.md) | Ce qu'on raconte, le ton, ce qu'on ne fait pas, comment on se distingue de la SOCA et de la Baller League |
 | [`03-joueurs.md`](03-joueurs.md) | Les joueurs et équipes envisagés, et la règle pour choisir qui passe à l'écran |
 | [`04-tournage.md`](04-tournage.md) | Les contraintes d'une journée de tournage : lieu, matériel, équipe, autorisations, déroulé type |
-| [`05-planning.md`](05-planning.md) | Le planning éditorial proposé, de décembre 2026 à mars 2027 |
+| [`05-planning.md`](05-planning.md) | Le planning de diffusion et de préparation : les Shorts tactiques d'abord (dès le 9/12), puis les mini-jeux (dès le 13/01) |
 | [`06-decisions.md`](06-decisions.md) | Ce que Bola doit trancher, avec une recommandation pour chaque point |
 | [`07-autorisation.md`](07-autorisation.md) | L'autorisation E3 version 2, avec le tournage hors match, et un avenant pour ceux qui ont déjà signé |
 
