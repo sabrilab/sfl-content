@@ -48,7 +48,7 @@ Tout le travail réseaux est sur la branche **`claude/nifty-clarke-882393`** de 
 - **Les lieux** : à Roubaix ou ailleurs dans la métropole.
 - **L'autorisation** : on ajoute le tournage hors match (fait, `07-autorisation.md`).
 - **Les joueurs** : vous les choisissez.
-- **Les « expériences footballistiques »** : c'est votre parcours. Ilyes connaît les clubs de la région (AS Templeuve, formé à l'US Lesquin, puis l'AS JBR à Roubaix, Flers à Villeneuve-d'Ascq, Wasquehal, Lambersart). Sabri a organisé, coordonné et fait le marketing de la Push Cup, un tournoi international de jeunes à Roubaix, et était au club de Lomelay. Ce que ça donne en formats : `01-formats.md` §C.
+- **Les « expériences footballistiques »** : c'est votre parcours. Ilyes connaît les clubs de la région (AS Templeuve, formé à l'US Lesquin, puis l'AS JB Roubaix, Flers à Villeneuve-d'Ascq, Wasquehal, Lambersart). Sabri a organisé, coordonné et fait le marketing de la Pouss'Cup, un tournoi international de jeunes à Roubaix, et était au club de L'Hommelet (Roubaix). Ce que ça donne en formats : `01-formats.md` §C.
 
 ### Encore ouvert
 

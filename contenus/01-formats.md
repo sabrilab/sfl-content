@@ -65,7 +65,7 @@ Ils viennent des matchs. Gabarits chrome dans `reseaux/kit-chrome/semaine` (bran
 
 ## C. Long : les expériences footballistiques 🆕
 
-**Votre parcours, comme matière (07/12).** Ilyes connaît les clubs de la région de l'intérieur : débuts à l'AS Templeuve, formation à l'US Lesquin, puis l'AS JBR (Roubaix), Flers (Villeneuve-d'Ascq), Wasquehal, Lambersart. Sabri a organisé, coordonné et fait le marketing de la Push Cup, tournoi international de jeunes à Roubaix, et était au club de Lomelay. *Noms à vérifier : « Wascal Capro » a été lu Wasquehal, « Léquin » lu Lesquin, « Lomelay » et « Push Cup » sont écrits comme dictés.*
+**Votre parcours, comme matière (07/12).** Ilyes connaît les clubs de la région de l'intérieur : débuts à l'AS Templeuve, formation à l'US Lesquin, puis l'AS JB Roubaix, Flers (Villeneuve-d'Ascq), Wasquehal, Lambersart. Sabri a organisé, coordonné et fait le marketing de la Pouss'Cup, tournoi international de jeunes à Roubaix, et était au club de L'Hommelet (Roubaix). *Orthographes vérifiées le 07/12 : US Lesquin (confirmé), Pouss'Cup (organisée par la Ville de Roubaix et le FC Roubaix Académie, U11, 24 équipes, 12 nationalités, au Parc des sports de Roubaix), AS JB Roubaix. L'Hommelet est un quartier de Roubaix : le nom officiel du club reste à confirmer. Wasquehal (dicté « Wascal Capro ») aussi.*
 
 C'est ce qui manque à la SOCA comme à la Baller League : **deux hommes du foot amateur de la métropole qui savent d'où viennent les joueurs**. Formats qu'on peut en tirer (à valider) :
 
@@ -74,7 +74,7 @@ C'est ce qui manque à la SOCA comme à la Baller League : **deux hommes du foot
 | X1 | **Retour au club** | Ilyes retourne dans un club de son parcours, retrouve un éducateur ou un ancien coéquipier, et invite un joueur du club à venir jouer un dimanche SFL | L'accord du club, 1 demi-journée |
 | X2 | **Le scout du dimanche** | Ilyes regarde un joueur SFL pendant une journée et dit, comme un recruteur, où il aurait joué et à quel niveau | Un dimanche filmé |
 | X3 | **D'où tu viens ?** | Un joueur SFL raconte son club d'enfance ; Ilyes le connaît ou pas, et ils comparent | 2 joueurs, une salle |
-| X4 | **Organiser un tournoi** | Sabri raconte la Push Cup : ce qu'il faut pour faire venir des équipes d'ailleurs ; en coulisses d'une journée SFL | Archives de la Push Cup, si elles existent |
+| X4 | **Organiser un tournoi** | Sabri raconte la Pouss'Cup : ce qu'il faut pour faire venir des équipes d'ailleurs ; en coulisses d'une journée SFL | Archives de la Pouss'Cup, si elles existent |
 | X5 | **Le derby des clubs** | Des joueurs SFL regroupés par club d'origine, pour un match à part | 10 joueurs qui ont des clubs en commun |
 
 **Attention à la règle de lieu.** Depuis le 12/11, rien n'est publié avec un nom de ville ou de lieu. Ces formats nomment des clubs et des villes : il faut décider si la règle s'assouplit pour eux (`06-decisions.md`, point 13).
