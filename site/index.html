@@ -1731,6 +1731,118 @@ main#home>.marquee span{color:#fff!important;-webkit-text-stroke-color:#fff!impo
 /* passe30 : plus de bloc vidéo en haut */
 #home .trophees{padding-top:110px!important}
 @media(min-width:900px){#home .trophees .tr-tete{margin-top:56px!important}}
+
+/* passe32 : Chrome, titres minuscules blanc mat, cases de verre */
+:root{--X:#F2F1EC;--XT:#050506;--R:#F2F1EC;--N2:#F2F1EC;--P:#F2F1EC;--G1:rgba(255,255,255,.045);--G2:rgba(255,255,255,.10)}
+html body{background:#050506!important}
+html body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(900px 620px at 50% 0,rgba(110,135,220,.20),transparent 70%),radial-gradient(700px 500px at 88% 55%,rgba(35,70,212,.08),transparent 70%)}
+html body>*{position:relative;z-index:1}
+html body>header.top{position:fixed;z-index:50}
+html #home,html #home>section,html #home .band,html footer{background:transparent!important}
+/* haut de page */
+.hero32{padding:118px 0 46px;overflow:hidden;text-align:center}
+.h32{position:relative;display:flex;flex-direction:column;align-items:center}
+.h32::before{content:"";position:absolute;left:50%;top:-60px;width:820px;height:820px;transform:translateX(-50%);border:1px solid rgba(255,255,255,.10);border-radius:50%;pointer-events:none}
+.h32::after{content:"";position:absolute;left:-50vw;right:-50vw;top:350px;border-top:1px solid rgba(255,255,255,.10);pointer-events:none}
+.h32-boule{position:relative;z-index:1;width:min(440px,72vw);height:auto;filter:drop-shadow(0 60px 80px rgba(120,140,200,.28))}
+.h32-eye{position:relative;z-index:1;margin:6px 0 0;font:600 13px Inter,sans-serif;color:rgba(242,241,236,.6)}
+.h32-t{position:relative;z-index:1;margin:8px 0 0;font:800 clamp(52px,9vw,138px)/.9 "Inter Tight",Inter,sans-serif;letter-spacing:-.055em;color:var(--P);text-transform:lowercase}
+.h32-t em{font-style:normal;opacity:.45}
+.h32-sub{position:relative;z-index:1;margin:22px 0 24px;font:400 18px Inter,sans-serif;color:rgba(242,241,236,.7)}
+.h32-b{position:relative;z-index:1;display:flex;gap:10px;justify-content:center}
+.h32-btn{display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:14px;background:var(--P);color:#050506;font:700 14px Inter,sans-serif;text-decoration:none}
+.h32-btn.alt{background:rgba(255,255,255,.06);color:var(--P);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.h32-next{position:relative;z-index:1;margin-top:44px;display:flex;gap:20px;align-items:center;background:var(--G1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);border-radius:99px;padding:12px 14px 12px 26px;backdrop-filter:blur(14px);font:500 15px Inter,sans-serif;color:var(--P)}
+.h32-k{font-size:13px;opacity:.6}
+.h32-next b{font:800 44px/1 "Inter Tight",sans-serif;letter-spacing:-.05em;text-transform:lowercase}
+.h32-pill{background:var(--P);color:#050506;padding:8px 16px;border-radius:99px;font-weight:700;font-size:13px}
+.h32-pill:empty{display:none}
+html #home .trophees{padding-top:30px!important}
+html #home .tr-tete{margin-top:0!important}
+/* titres : minuscules droites, blanc mat */
+html #home .sm-h,html #home .sm-t,html #home .tr-h,html #home .trophees h2,html #home .tv3-cap b,html #home .pw-titre,html #home .en-lbl h3,html #home>section.figures b,html #home .tv3-h{text-transform:lowercase!important;font-style:normal!important;font-weight:800!important;letter-spacing:-.05em!important;color:var(--P)!important;-webkit-text-fill-color:var(--P)!important;background:none!important}
+html #home .tr-h span{opacity:.45}
+html #home .tr-eye{text-transform:none!important;letter-spacing:0!important;font-weight:600!important;color:rgba(242,241,236,.6)!important}
+/* étiquettes : plus de pavés pleins */
+html #home .eyebrow{background:none!important;box-shadow:none!important;color:rgba(242,241,236,.6)!important;-webkit-text-fill-color:rgba(242,241,236,.6)!important;padding:0!important;text-transform:none!important;letter-spacing:0!important;font-weight:600!important;font-size:13px!important}
+html #home .tv3-h{padding:0 16px!important;font-size:20px!important}
+html #home .tv3-live{background:#FF0000!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-radius:99px!important;margin:18px 0 0 18px}
+html #home .tvb{background:var(--P)!important;color:#050506!important;border-radius:10px!important;font-style:italic}
+/* boutons */
+html #home .pw-btn:not(.soon),html header.top a.btn,html #home .tv3-btns .yt{background:var(--P)!important;color:#050506!important;-webkit-text-fill-color:#050506!important;border-radius:14px!important;text-transform:none!important;font-weight:700!important;letter-spacing:0!important}
+html #home .pw-btn.soon,html #home .tv3-btns .tw{border-radius:14px!important;background:rgba(255,255,255,.06)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)!important;color:var(--P)!important;text-transform:none!important}
+html #home .fc-nav button,html #home .tr-fl{background:rgba(255,255,255,.08)!important;color:var(--P)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)!important;border-radius:14px!important}
+html #home .tv3-play{background:var(--P)!important;color:#050506!important}
+html #home .tr-dots button.on{background:var(--P)!important}
+/* barre du haut en verre */
+html header.top .wrap{background:rgba(255,255,255,.05)!important;border-color:rgba(255,255,255,.12)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)!important;border-radius:20px!important;backdrop-filter:blur(16px)}
+html header.top nav.main a.on,html header.top nav.main a[aria-current]{color:var(--P)!important}
+/* SFL TV en cases */
+html #home .tv3-head{border:0!important}
+html #home .tp{border:0!important;background:rgba(255,255,255,.06)!important;border-radius:14px!important;padding:6px 14px 6px 8px!important}
+html #home .tv3 .sm-next{display:none!important}
+html #home .tv3-grid{border:0!important;gap:16px!important;margin-top:18px}
+html #home .tv3-ecran{border-radius:26px!important;overflow:hidden;box-shadow:inset 0 0 0 1px var(--G2)}
+html #home .tv3-courts{background:var(--G1)!important;box-shadow:inset 0 0 0 1px var(--G2)!important;border:0!important;border-radius:26px!important;padding:18px 0 16px!important}
+html #home .fc-rail figure{border-radius:18px!important;overflow:hidden}
+html #home .fc-rail b{color:var(--P)!important}
+html #home .tv3-sub{border:0!important;margin-top:16px!important;padding-top:0!important}
+html #home .sm-match{background:var(--G1)!important;box-shadow:inset 0 0 0 1px var(--G2)!important;border-radius:26px!important;padding:28px 30px!important;border:0!important}
+html #home .sm-match .terrain{border-radius:20px!important;overflow:hidden}
+html #home .sboard .w{background:var(--P)!important;color:#050506!important;-webkit-text-fill-color:#050506!important}
+html #home .rep-mention{border:0!important;background:var(--G1);box-shadow:inset 0 0 0 1px var(--G2);border-radius:18px;padding:12px 18px!important;margin-top:16px!important}
+/* offres */
+html #home .ensemble{background:transparent!important}
+html #home .en-moitie{border:0!important}
+html #home .pw{gap:16px!important}
+html #home .pw-carte{background:var(--G1)!important;box-shadow:inset 0 0 0 1px var(--G2)!important;border:0!important;border-radius:26px!important;padding:26px!important}
+html #home .pw-joueur{background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.03) 60%)!important;box-shadow:inset 0 0 0 1.5px rgba(242,241,236,.6),0 30px 90px rgba(120,140,200,.16)!important}
+html #home .pw-offre{box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)!important;border-radius:16px!important}
+html #home .pw-feats i{background:var(--P)!important;color:#050506!important}
+html #home .pw-bascule button[aria-checked=true],html #home .pw-eco:not(.gris){background:var(--P)!important;color:#050506!important}
+html #home .follow a b{color:var(--P)!important}
+/* chiffres */
+html #home>section.figures{background:transparent!important;padding:20px 0 60px!important}
+html #home>section.figures .wrap{background:var(--G1);box-shadow:inset 0 0 0 1px var(--G2);border-radius:26px;padding-top:30px!important;padding-bottom:26px!important}
+html #home>section.figures *{color:var(--P)!important;-webkit-text-fill-color:var(--P)!important}
+html #home>section.figures span{opacity:.7}
+html main#home>.marquee{background:transparent!important;border-color:rgba(255,255,255,.1)!important}
+html main#home>.marquee span{color:rgba(242,241,236,.5)!important;-webkit-text-stroke-color:rgba(242,241,236,.5)!important;text-transform:lowercase;font-style:normal!important}
+html #home .sm-lien{border-bottom-color:var(--P)!important;text-decoration-color:var(--P)!important}
+html #home a:focus-visible,html #home button:focus-visible{outline-color:var(--P)}
+/* passe32 bis */
+html header.top #when{display:none!important}
+html #home .pw-carte.pw-joueur{padding:26px!important}
+html #home .pw-bascule button[aria-checked=true],html #home .pw-eco:not(.gris){-webkit-text-fill-color:#050506!important}
+html #home .pw-eco{border-radius:6px!important}
+html #home .tv3-sub .sboard{transform:none!important;margin:0!important}
+html #home .sboard .duel-sc{font:800 clamp(72px,9vw,128px)/.85 "Inter Tight",sans-serif!important;letter-spacing:-.06em;display:flex;align-items:baseline;gap:.04em;white-space:nowrap}
+html #home .sboard .duel-sc b{font:inherit!important;background:none!important;padding:0!important;color:rgba(242,241,236,.4)!important;-webkit-text-fill-color:rgba(242,241,236,.4)!important}
+html #home .sboard .duel-sc b.w{color:var(--P)!important;-webkit-text-fill-color:var(--P)!important}
+html #home .sboard .duel-sc i{font-style:normal;opacity:.4}
+html #home .sm-match .sm-top{display:flex!important;flex-direction:column-reverse!important;align-items:flex-start!important;gap:14px!important}
+html #home .tv3-sub .sm-t{font-size:30px!important}
+html #home .en-head{margin-bottom:26px}
+html #home>section.figures .wrap{max-width:1176px!important;box-sizing:border-box;padding-left:32px!important;padding-right:32px!important}
+@media(max-width:980px){html #home>section.figures .wrap{margin:0 16px!important}html #home .pw-carte.pw-joueur{padding:20px!important}html #home .sboard .duel-sc{font-size:84px!important}}
+html #home .tv3-sub article.sm-c.sm-match.resume{padding:28px 30px!important}
+html #home .pw-carte{min-width:0!important;overflow:hidden}
+html #home .pw-carte>*{min-width:0!important;max-width:100%!important;box-sizing:border-box}
+html #home .pw-btn{white-space:normal!important}
+@media(max-width:980px){html #home .tv3-sub article.sm-c.sm-match.resume{padding:20px 18px!important}}
+html #home .pw-carte .pw-offre,html #home .pw-carte .pw-offre *{white-space:normal!important;min-width:0!important}
+html #home .pw-carte .pw-offre{width:100%!important}
+html #home .en-corps .pw article.pw-carte{padding:26px!important}
+html #home .pw-carte .pw-offre{width:auto!important;align-self:stretch}
+@media(max-width:980px){html #home .en-corps .pw article.pw-carte{padding:20px!important}}
+@media(max-width:980px){
+.hero32{padding:96px 0 34px}.h32::before{width:520px;height:520px;top:-30px}.h32::after{top:230px}
+.h32-t{font-size:clamp(46px,14vw,64px)}.h32-sub{font-size:16px;padding:0 10px}
+.h32-next{flex-direction:column;gap:6px;border-radius:26px;padding:16px 26px}
+html #home .sm-match{padding:20px 18px!important}
+html #home .pw-carte{padding:20px!important}
+html #home .tv3-courts{padding:16px 0 14px!important}
+}
 </style>
 
 
@@ -1765,7 +1877,16 @@ main#home>.marquee span{color:#fff!important;-webkit-text-stroke-color:#fff!impo
 <main id="home" class="view">
   
   
-  <section class="trophees" id="trophees" aria-label="Les trophées de fin de saison">
+  <section class="hero32" id="accueil" aria-label="Sunday Five League">
+<div class="wrap h32">
+<img class="h32-boule" src="img/bulle.webp" alt="SFL" width="900" height="900">
+<p class="h32-eye">Sunday Five League · saison 1</p>
+<h1 class="h32-t">du foot à 5.<br>chaque <em>dimanche.</em></h1>
+<p class="h32-sub">Tu viens seul, l'appli fait les équipes. Métropole lilloise.</p>
+<div class="h32-b"><a class="h32-btn" href="https://getbola.app/inscription" target="_blank" rel="noopener">viens jouer →</a><a class="h32-btn alt" href="#sfltv" data-home>voir SFL TV</a></div>
+<div class="h32-next"><span class="h32-k">prochaine journée</span><b id="h32-j"></b><span id="h32-d"></span><span class="h32-pill" id="h32-i"></span></div>
+</div></section>
+<section class="trophees" id="trophees" aria-label="Les trophées de fin de saison">
     <div class="tr-spot" aria-hidden="true"></div>
     <div class="wrap tr-tete">
       <p class="tr-eye">Cérémonie de fin de saison</p>
@@ -2662,5 +2783,6 @@ main#home>.marquee span{color:#fff!important;-webkit-text-stroke-color:#fff!impo
 (function(){function go(){document.querySelectorAll('#home .fc-rail figure').forEach(function(f){var s=f.querySelector('figcaption small');if(s)f.dataset.res=/YouTube/i.test(s.textContent)?'yt':'ig'})}
 if(document.readyState!='loading')setTimeout(go,300);else document.addEventListener('DOMContentLoaded',function(){setTimeout(go,300)})})();
 </script>
+<script>(function(){function c(){var a=function(i){var e=document.getElementById(i);return e?e.textContent.trim():''};var j=document.getElementById('h32-j');if(!j)return;j.textContent=a('nextJ');document.getElementById('h32-d').textContent=a('nextDate');document.getElementById('h32-i').textContent=a('nextInfo')}c();addEventListener('DOMContentLoaded',c);addEventListener('load',c);setTimeout(c,600);setTimeout(c,2500)})();</script>
 
 
