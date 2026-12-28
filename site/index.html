@@ -1872,6 +1872,77 @@ html #home .tv3-ecran>img{object-position:center 40%}
 .f33-c.big{grid-column:1/-1;min-height:260px}
 .f33-s{font-size:60px}.f33-c.big .f33-s{font-size:104px}
 }
+
+/* passe34 : rythme, fluidité, glitch sur le chrome */
+:root{--e34:cubic-bezier(.22,.8,.2,1)}
+.hero32{padding:104px 0 40px}
+.h32-bw{position:relative;z-index:1;display:block;width:min(390px,72vw,42vh);aspect-ratio:1;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--e34);will-change:transform}
+.h32-bw .h32-boule{display:block;width:100%;height:100%;animation:flotte34 7s ease-in-out infinite}
+.h32-bw i{position:absolute;inset:0;background:url(img/bulle.webp) center/contain no-repeat;opacity:0;pointer-events:none}
+.h32-bw i:nth-of-type(1){filter:sepia(.55) saturate(3) hue-rotate(150deg) brightness(1.08)}
+.h32-bw i:nth-of-type(2){filter:sepia(.55) saturate(3) hue-rotate(285deg) brightness(1.08)}
+.h32::before{top:-70px;width:760px;height:760px}.h32::after{top:300px}
+.h32-next{margin-top:32px;transition:box-shadow .3s,background .3s}
+.h32-next:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+@keyframes flotte34{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes gl34a{0%{opacity:0;transform:translate(0);clip-path:inset(0)}8%{opacity:1;transform:translate(-16px,0);clip-path:inset(30% 0 46% 0)}20%{opacity:1;transform:translate(13px,0);clip-path:inset(52% 0 26% 0)}34%{opacity:.95;transform:translate(-4px,0);clip-path:inset(40% 0 38% 0)}50%{opacity:1;transform:translate(18px,0);clip-path:inset(22% 0 60% 0)}66%{opacity:.95;transform:translate(-3px,0);clip-path:inset(60% 0 18% 0)}82%{opacity:.3;transform:translate(3px,0);clip-path:inset(0)}100%{opacity:0;transform:translate(0);clip-path:inset(0)}}
+@keyframes gl34b{0%{opacity:0;transform:translate(0);clip-path:inset(0)}10%{opacity:1;transform:translate(14px,0);clip-path:inset(44% 0 32% 0)}24%{opacity:1;transform:translate(-17px,0);clip-path:inset(26% 0 54% 0)}40%{opacity:.95;transform:translate(5px,0);clip-path:inset(62% 0 16% 0)}58%{opacity:.95;transform:translate(-12px,0);clip-path:inset(34% 0 44% 0)}76%{opacity:.3;transform:translate(-3px,0);clip-path:inset(0)}100%{opacity:0;transform:translate(0);clip-path:inset(0)}}
+@keyframes gl34c{0%,100%{transform:translate(0) skewX(0);filter:none}12%{transform:translate(-3px,1px) skewX(-6deg);filter:drop-shadow(4px 0 0 rgba(255,40,80,.85)) drop-shadow(-4px 0 0 rgba(40,220,255,.85))}28%{transform:translate(3px,-1px) skewX(4deg);filter:drop-shadow(-5px 0 0 rgba(255,40,80,.85)) drop-shadow(5px 0 0 rgba(40,220,255,.85))}44%{transform:translate(-1px,0) skewX(0);filter:drop-shadow(2px 0 0 rgba(255,40,80,.7)) drop-shadow(-2px 0 0 rgba(40,220,255,.7))}62%{transform:translate(2px,1px) skewX(-3deg);filter:drop-shadow(-3px 0 0 rgba(255,40,80,.8)) drop-shadow(3px 0 0 rgba(40,220,255,.8))}80%{transform:translate(0);filter:drop-shadow(1px 0 0 rgba(255,40,80,.5)) drop-shadow(-1px 0 0 rgba(40,220,255,.5))}}
+@keyframes gl34d{0%,100%{transform:translate(0);filter:none}15%{transform:translate(-4px,0);filter:drop-shadow(5px 0 0 rgba(255,60,110,.55)) drop-shadow(-5px 0 0 rgba(60,220,255,.55))}30%{transform:translate(4px,1px);filter:drop-shadow(-3px 0 0 rgba(255,60,110,.5)) drop-shadow(3px 0 0 rgba(60,220,255,.5))}45%{transform:translate(-2px,0);filter:none}60%{transform:translate(3px,-1px);filter:drop-shadow(4px 0 0 rgba(255,60,110,.5)) drop-shadow(-4px 0 0 rgba(60,220,255,.5))}78%{transform:translate(0);filter:drop-shadow(1px 0 0 rgba(255,60,110,.35)) drop-shadow(-1px 0 0 rgba(60,220,255,.35))}}
+@media(prefers-reduced-motion:no-preference){
+.h32-bw:hover i:nth-of-type(1),.h32-bw.gl i:nth-of-type(1){animation:gl34a .62s steps(1,end) 2}
+.h32-bw:hover i:nth-of-type(2),.h32-bw.gl i:nth-of-type(2){animation:gl34b .62s steps(1,end) 2}
+.h32-bw:hover .h32-boule,.h32-bw.gl .h32-boule{animation:gl34d .62s steps(1,end) 2}
+header.top a.logolink:hover svg,html #home .tvlogo:hover svg,footer .fbrand svg:hover,.g34c.gl{animation:gl34c .5s steps(1,end) 1}
+html #home .tr-it.on img:hover,html #home .tr-it.gl img{animation:gl34d .55s steps(1,end) 1!important}
+/* entrée du haut de page */
+html.js34 .h32-bw{animation:in34b 1.1s var(--e34) both}
+html.js34 .h32-eye,html.js34 .h32-t,html.js34 .h32-sub,html.js34 .h32-b,html.js34 .h32-next{animation:in34 .9s var(--e34) both}
+html.js34 .h32-eye{animation-delay:.15s}html.js34 .h32-t{animation-delay:.22s}html.js34 .h32-sub{animation-delay:.34s}html.js34 .h32-b{animation-delay:.42s}html.js34 .h32-next{animation-delay:.52s}
+/* apparition au défilement */
+html.js34 .a34{opacity:0;transform:translateY(22px);transition:opacity .7s var(--e34),transform .8s var(--e34);transition-delay:var(--d34,0s)}
+html.js34 .a34.in34{opacity:1;transform:none}
+}
+@keyframes in34{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes in34b{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:none}}
+/* survols */
+.f33-c,html #home .tv3-ecran,html #home .tv3-courts,html #home .pw-carte,html #home .rep-mention{transition:transform .45s var(--e34),box-shadow .45s var(--e34),background-color .45s}
+@media(hover:hover){
+.f33-c:hover,html #home .pw-carte:hover{transform:translateY(-5px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3),0 24px 60px rgba(0,0,0,.45)}
+.f33-c.big:hover{box-shadow:inset 0 0 0 1.5px rgba(242,241,236,.8),0 30px 90px rgba(120,140,200,.26)}
+html #home .pw-carte.pw-joueur:hover{box-shadow:inset 0 0 0 1.5px rgba(242,241,236,.85),0 30px 90px rgba(120,140,200,.26)!important}
+html #home .tv3-ecran:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+html #home .tv3-ecran>img{transition:transform 1.2s var(--e34)}
+html #home .tv3-ecran:hover>img{transform:scale(1.04)}
+html #home .fc-rail figure{transition:transform .4s var(--e34),filter .4s}
+html #home .fc-rail figure:hover{transform:translateY(-4px);filter:brightness(1.12)}
+html #home .tp{transition:background .25s,transform .25s var(--e34)}
+html #home .tp:hover{background:rgba(255,255,255,.12)!important;transform:translateY(-2px)}
+}
+.h32-btn,.h32-pill,html #home .pw-btn,html header.top a.btn,html #home .tv3-btns a,html #home .fc-nav button,html #home .tr-fl{transition:transform .2s var(--e34),background .25s,box-shadow .25s,opacity .25s!important}
+@media(hover:hover){.h32-btn:hover,.h32-pill:hover,html #home .pw-btn:not(.soon):hover,html header.top a.btn:hover,html #home .tv3-btns a:hover{transform:translateY(-2px)}
+.h32-btn:not(.alt):hover,html #home .pw-btn:not(.soon):hover,html header.top a.btn:hover{background:#fff!important}
+html #home .fc-nav button:hover,html #home .tr-fl:hover{background:rgba(255,255,255,.16)!important}}
+.h32-btn:active,.h32-pill:active,html #home .pw-btn:active,html header.top a.btn:active,html #home .tv3-btns a:active,html #home .fc-nav button:active,html #home .tr-fl:active{transform:scale(.96)!important}
+/* barre du haut */
+html header.top .wrap{transition:background .35s,box-shadow .35s,transform .35s var(--e34)}
+html.sc34 header.top .wrap{background:rgba(8,8,10,.78)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 14px 40px rgba(0,0,0,.5)!important}
+html header.top nav.main a{transition:color .2s,opacity .2s}
+/* rythme */
+.fin33{padding:34px 0 64px}
+html #home .trophees{padding-top:20px!important;padding-bottom:44px!important}
+html #home>section.band{padding-top:72px!important;padding-bottom:72px!important}
+html #home>section.figures{padding:8px 0 56px!important}
+#finales,#trophees,#sfltv,#rejoindre{scroll-margin-top:84px}
+html #home .fc-rail{scroll-behavior:smooth;-webkit-overflow-scrolling:touch}
+html #home img{image-rendering:auto}
+@media(max-width:980px){
+.hero32{padding:92px 0 30px}.h32-bw{width:min(280px,70vw)}.h32::before{width:500px;height:500px;top:-40px}.h32::after{top:232px}
+.h32-next{margin-top:26px}
+.fin33{padding:14px 0 44px}
+html #home>section.band{padding-top:48px!important;padding-bottom:48px!important}
+html #home .trophees{padding-bottom:30px!important}
+}
 </style>
 
 
@@ -1908,8 +1979,8 @@ html #home .tv3-ecran>img{object-position:center 40%}
   
   <section class="hero32" id="accueil" aria-label="Sunday Five League">
 <div class="wrap h32">
-<img class="h32-boule" src="img/bulle.webp" alt="SFL" width="900" height="900">
-<p class="h32-eye">Sunday Five League · saison 1</p>
+<span class="g34 h32-bw" tabindex="-1"><img class="h32-boule" src="img/bulle.webp" alt="SFL" width="900" height="900"><i aria-hidden="true"></i><i aria-hidden="true"></i></span>
+<p class="h32-eye">Sunday Five League</p>
 <h1 class="h32-t">du foot à 5.<br>chaque <em>dimanche.</em></h1>
 <p class="h32-sub">Tu viens seul, l'appli fait les équipes. Métropole lilloise.</p>
 <div class="h32-b"><a class="h32-btn" href="https://getbola.app/inscription" target="_blank" rel="noopener">viens jouer →</a><a class="h32-btn alt" href="#sfltv" data-home>voir SFL TV</a></div>
@@ -2829,11 +2900,34 @@ var noms=['la finale','la petite finale','le bronze'],ok=true,h='';
 der.matchs.forEach(function(m,i){var e=m.equipes||[];if(e.length!==2||e[0].score==null||e[1].score==null){ok=false;return}
 var s=function(x){return x.gagne?'<b>'+x.score+'</b>':x.score};
 h+='<article class="f33-c'+(i===0?' big':'')+'"><div class="f33-n">'+(i===0?'<i>J12</i>':'')+noms[i]+'</div><div><div class="f33-s">'+s(e[0])+'<em>–</em>'+s(e[1])+'</div>'+(i===0?'<a class="f33-l" href="#dimanche" data-home>voir la feuille de match →</a>':'')+'</div></article>'});
-if(ok){g.innerHTML=h;document.getElementById('f33-eye').textContent='Dimanche '+der.date.replace('déc.','décembre')+' · fin de la saison 1';sec.hidden=false;
+if(ok){g.innerHTML=h;document.getElementById('f33-eye').textContent='Dimanche '+der.date.replace('déc.','décembre')+' · la saison est finie';sec.hidden=false;
 var t=document.querySelector('#dimanche .sm-match .sm-t');if(t)t.textContent='la finale.'}}
-if(ENTRE){var n=document.querySelector('.h32-next');if(n)n.innerHTML='<span class="h32-k">saison 1 terminée</span><b>saison 2</b><span>de février à mai</span><a class="h32-pill" href="https://getbola.app/inscription" target="_blank" rel="noopener">inscris-toi →</a>';
-var l=document.getElementById('tv-live');if(l){l.textContent='Saison 2';l.parentNode.classList.add('off')}var q=document.getElementById('tv-quand');if(q)q.textContent='retour en février';}
+if(ENTRE){var n=document.querySelector('.h32-next');if(n)n.innerHTML='<span class="h32-k">prochaine saison</span><b>en février</b><span>jusqu\'en mai</span><a class="h32-pill" href="https://getbola.app/inscription" target="_blank" rel="noopener">inscris-toi →</a>';
+var l=document.getElementById('tv-live');if(l){l.textContent='Prochaine saison';l.parentNode.classList.add('off')}var q=document.getElementById('tv-quand');if(q)q.textContent='retour en février';}
 }
 go();addEventListener('load',go);setTimeout(go,700);setTimeout(go,2600)})();</script>
+<script>(function(){var d=document,H=d.documentElement,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!red)H.classList.add('js34');
+function sc(){H.classList.toggle('sc34',scrollY>40)}sc();addEventListener('scroll',sc,{passive:true});
+function init(){
+var S='.f33-eye,.f33-h,.f33-c,#home .tr-tete,#home .tv3-head,#home .tv3-ecran,#home .tv3-courts,#home .sm-match,#home .rep-mention,#home .en-head,#home .en-lbl,#home .pw-carte,#home>section.figures .wrap';
+var els=[].filter.call(d.querySelectorAll(S),function(e){return !e.classList.contains('rv')&&!e.classList.contains('a34')});
+if(!red&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in34');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+els.forEach(function(e){var k=0,p=e.previousElementSibling;while(p&&k<3){k++;p=p.previousElementSibling}
+if(e.matches('.f33-c,.pw-carte'))e.style.setProperty('--d34',(k*.09)+'s');e.classList.add('a34');
+if(e.getBoundingClientRect().top<innerHeight*.9)e.classList.add('in34');else io.observe(e)});
+setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in34')})},1200)}
+var bw=d.querySelector('.h32-bw'),he=d.querySelector('.hero32');
+if(bw&&he&&!red){
+if(matchMedia('(hover:hover)').matches){var raf=0;he.addEventListener('mousemove',function(e){if(raf)return;raf=requestAnimationFrame(function(){raf=0;var r=bw.getBoundingClientRect(),x=(e.clientX-(r.left+r.width/2))/innerWidth,y=(e.clientY-(r.top+r.height/2))/innerHeight;bw.style.setProperty('--ry',(x*16).toFixed(2)+'deg');bw.style.setProperty('--rx',(-y*14).toFixed(2)+'deg')})});
+he.addEventListener('mouseleave',function(){bw.style.setProperty('--ry','0deg');bw.style.setProperty('--rx','0deg')})}
+function burst(el,ms){el.classList.remove('gl');void el.offsetWidth;el.classList.add('gl');setTimeout(function(){el.classList.remove('gl')},ms)}
+bw.addEventListener('touchstart',function(){burst(bw,1300)},{passive:true});
+setTimeout(function(){burst(bw,1300)},1500);
+[].forEach.call(d.querySelectorAll('#home .tr-scene'),function(s){s.addEventListener('touchstart',function(){var f=s.querySelector('.tr-it.on');if(f)burst(f,600)},{passive:true})});
+[].forEach.call(d.querySelectorAll('header.top a.logolink svg,#home .tvlogo svg'),function(s){s.classList.add('g34c');s.parentNode.addEventListener('touchstart',function(){burst(s,550)},{passive:true})});
+}}
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',init);else init();
+})();</script>
 
 
