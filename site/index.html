@@ -1943,6 +1943,46 @@ html #home img{image-rendering:auto}
 html #home>section.band{padding-top:48px!important;padding-bottom:48px!important}
 html #home .trophees{padding-bottom:30px!important}
 }
+/* passe35 : les dates des saisons en grand, tout en haut */
+.hero32{padding-top:92px!important}
+.s35{position:relative;z-index:2;width:100%;max-width:1120px;margin:0 auto 34px;text-align:left}
+.s35-eye{margin:0 0 12px;font:600 12px Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(242,241,236,.55);text-align:center}
+.s35-g2{display:grid;grid-template-columns:1.25fr 1fr;gap:12px}
+.s35-c{position:relative;margin:0;padding:22px 26px 22px;border-radius:26px;background:var(--G1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);backdrop-filter:blur(14px);overflow:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.s35-c:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.s35-c.fort{background:#F2F1EC;color:#060607;box-shadow:0 30px 80px -30px rgba(120,150,255,.55)}
+.s35-c p{margin:0}
+.s35-k{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(242,241,236,.6)}
+.s35-c.fort .s35-k{color:rgba(6,6,7,.6)}
+.s35-p{display:inline-flex;align-items:center;gap:7px;padding:5px 10px 5px 9px;border-radius:99px;background:#060607;color:#F2F1EC;letter-spacing:.08em;font-size:11px}
+.s35-p::before{content:"";width:7px;height:7px;border-radius:50%;background:#3DDC84;animation:s35p 1.8s ease-in-out infinite}
+@keyframes s35p{50%{opacity:.25}}
+.s35-g{margin-top:10px!important;font:800 clamp(54px,9.2vw,132px)/.86 "Inter Tight",Inter,sans-serif;letter-spacing:-.06em;text-transform:lowercase;white-space:nowrap;color:var(--P)}
+.s35-c.fort .s35-g{color:#060607}
+.s35-c:not(.fort) .s35-g{font-size:clamp(40px,5.9vw,84px);opacity:.92;margin-top:22px!important}
+.s35-s{margin-top:8px!important;font:800 clamp(22px,2.9vw,40px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.04em;text-transform:lowercase;color:rgba(242,241,236,.5)}
+.s35-c.fort .s35-s{color:rgba(6,6,7,.5)}
+.s35-n{margin-top:14px!important;font:500 14px Inter,sans-serif;color:rgba(242,241,236,.62)}
+.s35-c.fort .s35-n{color:rgba(6,6,7,.7)}
+.s35-cta{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:12px;padding:10px 10px 10px 26px;border-radius:99px;background:var(--G1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:var(--P);text-decoration:none;font:500 15px Inter,sans-serif;transition:box-shadow .3s,background .3s}
+.s35-cta:hover{background:var(--G2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+.s35-cta span i{font-style:normal}
+.s35-cta b{flex:none;padding:13px 22px;border-radius:99px;background:#F2F1EC;color:#060607;font:700 15px Inter,sans-serif;transition:transform .25s}
+.s35-cta:hover b{transform:translateX(3px)}
+.s35-cta:active b{transform:scale(.97)}
+html.js34 .s35{animation:in34 .9s var(--e34) both;animation-delay:.05s}
+.hero32 .h32-bw{width:min(300px,60vw,32vh)}
+@media(max-width:760px){.hero32{padding-top:82px!important}
+.s35{margin-bottom:22px}
+.s35-g2{grid-template-columns:1fr;gap:10px}
+.s35-c{padding:18px 20px;border-radius:22px}
+.s35-g{font-size:clamp(60px,19vw,84px)}
+.s35-c:not(.fort) .s35-g{font-size:clamp(44px,14vw,60px);margin-top:10px!important}
+.s35-cta span i{display:none}
+.s35-n{margin-top:10px!important}
+.s35-cta{padding:8px 8px 8px 20px;font-size:13.5px;line-height:1.25}
+.s35-cta b{padding:12px 16px;font-size:14px}
+.hero32 .h32-bw{width:min(210px,54vw)}}
 </style>
 
 
@@ -1979,12 +2019,12 @@ html #home .trophees{padding-bottom:30px!important}
   
   <section class="hero32" id="accueil" aria-label="Sunday Five League">
 <div class="wrap h32">
+<div class="s35" id="saisons" aria-label="Les prochaines saisons"><p class="s35-eye">les prochaines saisons</p><div class="s35-g2"><article class="s35-c fort"><p class="s35-k"><span>prochaine saison</span><span class="s35-p">inscriptions ouvertes</span></p><p class="s35-g">7 février</p><p class="s35-s">→ mai 2027</p><p class="s35-n">coup d'envoi le dimanche 7 février 2027</p></article><article class="s35-c"><p class="s35-k"><span>saison suivante</span></p><p class="s35-g">septembre</p><p class="s35-s">→ décembre 2027</p><p class="s35-n">dates à venir</p></article></div><a class="s35-cta" href="https://getbola.app/inscription" target="_blank" rel="noopener"><span>réserve ta place<i> pour le 7 février</i></span><b>je m'inscris →</b></a></div>
 <span class="g34 h32-bw" tabindex="-1"><img class="h32-boule" src="img/bulle.webp" alt="SFL" width="900" height="900"><i aria-hidden="true"></i><i aria-hidden="true"></i></span>
 <p class="h32-eye">Sunday Five League</p>
 <h1 class="h32-t">du foot à 5.<br>chaque <em>dimanche.</em></h1>
 <p class="h32-sub">Tu viens seul, l'appli fait les équipes. Métropole lilloise.</p>
 <div class="h32-b"><a class="h32-btn" href="https://getbola.app/inscription" target="_blank" rel="noopener">viens jouer →</a><a class="h32-btn alt" href="#sfltv" data-home>voir SFL TV</a></div>
-<div class="h32-next"><span class="h32-k">prochaine journée</span><b id="h32-j"></b><span id="h32-d"></span><span class="h32-pill" id="h32-i"></span></div>
 </div></section>
 <section class="fin33" id="finales" aria-label="Les finales" hidden>
 <div class="wrap">
